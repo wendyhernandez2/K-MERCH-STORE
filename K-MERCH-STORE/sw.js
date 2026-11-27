@@ -1,5 +1,5 @@
 
-const CACHE = 'k-merch-store-v1';
+const CACHE = 'k-merch-store-v2';
 
 const ARCHIVOS = [
   './',
@@ -11,13 +11,11 @@ const ARCHIVOS = [
   './404.html',
   './manifest.json',
 
-  // Estilos CSS
   './css/variables.css',
   './css/base.css',
   './css/components.css',
   './css/pages.css',
 
-  // JavaScript
   './js/main.js',
   './js/inicio.js',
   './js/catalogo.js',
@@ -25,10 +23,8 @@ const ARCHIVOS = [
   './js/carrito.js',
   './js/contacto.js',
 
-  // Datos
   './data/productos.json',
 
-  // Imágenes de productos
   './img/p1.svg',
   './img/p2.svg',
   './img/p3.svg',
@@ -38,34 +34,81 @@ const ARCHIVOS = [
   './img/p7.svg',
   './img/p8.svg',
 
-  // Íconos PWA
   './icons/icon-192.png',
   './icons/icon-512.png'
 ];
 
-// Instalación: guarda los archivos en caché
-self.addEventListener('install', e => {
-  e.waitUntil(
-    caches.open(CACHE).then(c => c.addAll(ARCHIVOS))
+// Instalación: guarda los archivos disponibles
+self.addEventListener('install', event => {
+  event.waitUntil(
+    caches.open(CACHE).then(async cache => {
+      const resultados = await Promise.all(
+        ARCHIVOS.map(async archivo => {
+          try {
+            const url = new URL(archivo, self.registration.scope);
+            const respuesta = await fetch(url);
+
+            if (respuesta.ok) {
+              await cache.put(url, respuesta);
+            } else {
+              console.warn('No se pudo guardar:', archivo);
+            }
+          } catch (error) {
+            console.warn('Error al guardar:', archivo, error);
+          }
+        })
+      );
+    })
   );
+
   self.skipWaiting();
 });
 
-// Activación: borra cachés antiguas
-self.addEventListener('activate', e => {
-  e.waitUntil(
+// Activación: elimina cachés anteriores
+self.addEventListener('activate', event => {
+  event.waitUntil(
     caches.keys().then(keys =>
       Promise.all(
-        keys.filter(k => k !== CACHE).map(k => caches.delete(k))
+        keys
+          .filter(key => key !== CACHE)
+          .map(key => caches.delete(key))
       )
-    )
+    ).then(() => self.clients.claim())
   );
-  self.clients.claim();
 });
 
-// Peticiones: responde desde caché y, si no hay, desde la red
-self.addEventListener('fetch', e => {
-  e.respondWith(
-    caches.match(e.request).then(res => res || fetch(e.request))
+// Responde desde caché y guarda recursos nuevos
+self.addEventListener('fetch', event => {
+  if (event.request.method !== 'GET') return;
+
+  const url = new URL(event.request.url);
+
+  if (url.origin !== self.location.origin) return;
+
+  event.respondWith(
+    caches.match(event.request).then(async respuestaCache => {
+      if (respuestaCache) return respuestaCache;
+
+      try {
+        const respuestaRed = await fetch(event.request);
+
+        if (respuestaRed.ok) {
+          const cache = await caches.open(CACHE);
+          cache.put(event.request, respuestaRed.clone());
+        }
+
+        return respuestaRed;
+      } catch (error) {
+        if (event.request.mode === 'navigate') {
+          return (
+            await caches.match(
+              new URL('./index.html', self.registration.scope)
+            )
+          ) || Response.error();
+        }
+
+        return Response.error();
+      }
+    })
   );
 });
