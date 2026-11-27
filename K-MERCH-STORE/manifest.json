@@ -1,8 +1,9 @@
+
 {
   "name": "K-MERCH STORE",
   "short_name": "K-MERCH",
-  "start_url": "/index.html",
-  "scope": "/",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0d6efd",
