@@ -1,0 +1,91 @@
+
+[
+  {
+    "id": 1,
+    "name": "BTS - Album Proof",
+    "artist": "BTS",
+    "category": "Albumes",
+    "price": 650,
+    "image": "img/p1.svg",
+    "featured": true,
+    "stock": 12,
+    "description": "Álbum de colección de BTS."
+  },
+  {
+    "id": 2,
+    "name": "BLACKPINK - Born Pink",
+    "artist": "BLACKPINK",
+    "category": "Albumes",
+    "price": 580,
+    "image": "img/p2.svg",
+    "featured": true,
+    "stock": 8,
+    "description": "Álbum Born Pink de BLACKPINK."
+  },
+  {
+    "id": 3,
+    "name": "BTS - Photocard Collection",
+    "artist": "BTS",
+    "category": "Photocards",
+    "price": 180,
+    "image": "img/p3.svg",
+    "featured": true,
+    "stock": 20,
+    "description": "Colección de photocards de BTS."
+  },
+  {
+    "id": 4,
+    "name": "Stray Kids - Photocard Set",
+    "artist": "Stray Kids",
+    "category": "Photocards",
+    "price": 220,
+    "image": "img/p4.svg",
+    "featured": false,
+    "stock": 15,
+    "description": "Set de photocards de Stray Kids."
+  },
+  {
+    "id": 5,
+    "name": "BTS Army Bomb",
+    "artist": "BTS",
+    "category": "Lightsticks",
+    "price": 1250,
+    "image": "img/p5.svg",
+    "featured": true,
+    "stock": 5,
+    "description": "Lightstick inspirado en BTS."
+  },
+  {
+    "id": 6,
+    "name": "BLACKPINK Lightstick",
+    "artist": "BLACKPINK",
+    "category": "Lightsticks",
+    "price": 1100,
+    "image": "img/p6.svg",
+    "featured": false,
+    "stock": 7,
+    "description": "Lightstick inspirado en BLACKPINK."
+  },
+  {
+    "id": 7,
+    "name": "K-pop Keychain Collection",
+    "artist": "K-pop",
+    "category": "Accesorios",
+    "price": 120,
+    "image": "img/p7.svg",
+    "featured": false,
+    "stock": 25,
+    "description": "Colección de llaveros K-pop."
+  },
+  {
+    "id": 8,
+    "name": "K-pop Mystery Box",
+    "artist": "K-pop",
+    "category": "Accesorios",
+    "price": 350,
+    "image": "img/p8.svg",
+    "featured": true,
+    "stock": 10,
+    "description": "Caja sorpresa con artículos K-pop."
+  }
+]

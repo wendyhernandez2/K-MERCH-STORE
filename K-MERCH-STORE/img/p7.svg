@@ -1,0 +1,15 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg7" x2="1" y2="1">
+      <stop stop-color="#f7d9f3"/>
+      <stop offset="1" stop-color="#b39be2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="35" fill="url(#bg7)"/>
+  <circle cx="300" cy="150" r="45" fill="none" stroke="#fff" stroke-width="15"/>
+  <path d="M300 195 L300 240" stroke="#fff" stroke-width="12"/>
+  <path d="M300 220 L410 330 L300 450 L190 330 Z" fill="#e9b6e4" stroke="#fff" stroke-width="8"/>
+  <path d="M300 260 L320 310 L375 315 L333 350 L345 405 L300 375 L255 405 L267 350 L225 315 L280 310 Z" fill="#fff"/>
+  <text x="300" y="520" text-anchor="middle" fill="#fff" font-family="Arial" font-size="32" font-weight="bold">K-POP KEYCHAIN</text>
+</svg>

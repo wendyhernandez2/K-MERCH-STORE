@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Revisa tus productos seleccionados en K-MERCH STORE.">
+
+  <!-- CONFIGURACIÓN PWA -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d6efd">
+
+  <title>Mi carrito | K-MERCH STORE</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/carrito.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">K-MERCH <span>STORE</span></a>
+
+    <nav class="main-nav">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="carrito.html" aria-current="page">
+        Carrito (<span id="cart-count">0</span>)
+      </a>
+    </nav>
+
+    <button id="theme-toggle" class="btn btn-secondary" type="button">
+      🌙
+    </button>
+  </header>
+
+  <main class="page-container">
+    <section class="page-heading">
+      <p class="eyebrow">TUS FAVORITOS TE ESPERAN</p>
+      <h1>Mi carrito 🛒</h1>
+      <p>Revisa tus productos antes de continuar.</p>
+    </section>
+
+    <section class="cart-layout">
+      <div id="cart-products">
+        <p>Cargando carrito...</p>
+      </div>
+
+      <aside class="cart-summary">
+        <h2>Resumen de compra</h2>
+
+        <div class="summary-row">
+          <span>Total</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+
+        <button class="btn btn-primary" id="checkout-button" type="button">
+          Finalizar compra
+        </button>
+
+        <a href="catalogo.html" class="btn btn-secondary">
+          Seguir comprando
+        </a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 K-MERCH STORE. Hecho con 💜 para fans del K-pop.</p>
+  </footer>
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js')
+        .then(reg => console.log('SW registrado:', reg.scope))
+        .catch(err => console.error('Error al registrar SW:', err));
+    });
+  }
+</script>
+</body>
+</html>

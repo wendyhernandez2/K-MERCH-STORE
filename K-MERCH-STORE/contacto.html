@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ponte en contacto con K-MERCH STORE.">
+
+  <!-- CONFIGURACIÓN PWA -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d6efd">
+
+  <title>Contacto | K-MERCH STORE</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/contacto.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">K-MERCH <span>STORE</span></a>
+
+    <nav class="main-nav">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="contacto.html" aria-current="page">Contacto</a>
+      <a href="carrito.html">Carrito (<span id="cart-count">0</span>)</a>
+    </nav>
+
+    <button id="theme-toggle" class="btn btn-secondary" type="button">
+      🌙
+    </button>
+  </header>
+
+  <main class="page-container">
+    <section class="page-heading">
+      <p class="eyebrow">ESTAMOS PARA AYUDARTE</p>
+      <h1>Contáctanos 💌</h1>
+      <p>¿Tienes alguna duda sobre tus productos? Escríbenos.</p>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-information">
+        <h2>¡Hablemos!</h2>
+        <p>En K-MERCH STORE nos encanta atender a nuestra comunidad K-pop.</p>
+        <p>💜 Atención a fans y coleccionistas.</p>
+        <p>📦 Consultas sobre productos y pedidos.</p>
+        <p>✨ Sugerencias y comentarios.</p>
+      </div>
+
+      <form id="contact-form" class="contact-form">
+        <label for="name">Nombre completo</label>
+        <input type="text" id="name" name="name" required
+          placeholder="Escribe tu nombre">
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required
+          placeholder="ejemplo@correo.com">
+
+        <label for="subject">Asunto</label>
+        <input type="text" id="subject" name="subject" required
+          placeholder="¿Sobre qué deseas escribirnos?">
+
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="5" required
+          minlength="10" placeholder="Escribe tu mensaje..."></textarea>
+
+        <button type="submit" class="btn btn-primary">
+          Enviar mensaje 💜
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 K-MERCH STORE. Hecho con 💜 para fans del K-pop.</p>
+  </footer>
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js')
+        .then(reg => console.log('SW registrado:', reg.scope))
+        .catch(err => console.error('Error al registrar SW:', err));
+    });
+  }
+</script>
+</body>
+</html>

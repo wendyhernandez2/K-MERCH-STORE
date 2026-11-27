@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="K-MERCH STORE, tu tienda favorita de álbumes, photocards y mercancía K-pop.">
+
+    <title>K-MERCH STORE | Tu mundo K-pop</title>
+
+    <!-- CONFIGURACIÓN PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0d6efd">
+
+    <!-- ESTILOS CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE ANUNCIOS -->
+    <div class="top-bar">
+        💜 ¡Bienvenido a K-MERCH STORE! Tu mundo K-pop comienza aquí 💜
+    </div>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                K-MERCH<span> STORE</span>
+            </a>
+
+            <button class="nav-icon menu-toggle" id="menuToggle"
+                aria-label="Abrir menú">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="nav-icon" id="theme-toggle"
+                    aria-label="Cambiar tema" type="button">
+                    🌙
+                </button>
+
+                <a href="carrito.html" class="nav-icon"
+                    aria-label="Ver carrito">
+                    🛒
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SECCIÓN PRINCIPAL -->
+        <section class="hero">
+            <div class="container">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+                        ✨ THE K-POP EXPERIENCE
+                    </span>
+
+                    <h1>
+                        Tu pasión por el K-pop,
+                        <span>en un solo lugar.</span>
+                    </h1>
+
+                    <p>
+                        Descubre álbumes, photocards, lightsticks
+                        y mercancía de tus grupos favoritos.
+                        ¡Encuentra eso que tanto estabas buscando!
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="catalogo.html" class="btn btn-primary">
+                            Explorar catálogo →
+                        </a>
+
+                        <a href="#categorias" class="btn btn-secondary">
+                            Descubrir más
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CATEGORÍAS -->
+        <section class="section" id="categorias">
+            <div class="container">
+
+                <div class="text-center">
+                    <h2 class="section-title">
+                        Explora nuestras categorías 💜
+                    </h2>
+
+                    <p class="section-description">
+                        Todo lo que necesitas para tu colección K-pop.
+                    </p>
+                </div>
+
+                <div class="category-grid">
+
+                    <a href="catalogo.html?categoria=Albumes"
+                        class="category-card">
+                        <div class="category-icon">💿</div>
+                        <h3>Álbumes</h3>
+                    </a>
+
+                    <a href="catalogo.html?categoria=Photocards"
+                        class="category-card">
+                        <div class="category-icon">📸</div>
+                        <h3>Photocards</h3>
+                    </a>
+
+                    <a href="catalogo.html?categoria=Lightsticks"
+                        class="category-card">
+                        <div class="category-icon">💡</div>
+                        <h3>Lightsticks</h3>
+                    </a>
+
+                    <a href="catalogo.html?categoria=Accesorios"
+                        class="category-card">
+                        <div class="category-icon">🎀</div>
+                        <h3>Accesorios</h3>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PRODUCTOS DESTACADOS -->
+        <section class="section">
+            <div class="container">
+
+                <div class="text-center">
+                    <h2 class="section-title">
+                        Productos destacados ✨
+                    </h2>
+
+                    <p class="section-description">
+                        Descubre algunos de los favoritos de nuestra tienda.
+                    </p>
+                </div>
+
+                <div class="product-grid" id="featured-products">
+                    <!-- LOS PRODUCTOS SE CARGAN AUTOMÁTICAMENTE -->
+                </div>
+
+                <div class="text-center" style="margin-top: 35px;">
+                    <a href="catalogo.html" class="btn btn-primary">
+                        Ver todos los productos →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BANNER FINAL -->
+        <section class="section">
+            <div class="container">
+
+                <div class="contact-info text-center">
+
+                    <h2>¡Tu colección merece lo mejor! 💜</h2>
+
+                    <p>
+                        Encuentra tus productos favoritos y
+                        dale un toque especial a tu colección.
+                    </p>
+
+                    <a href="catalogo.html" class="btn btn-primary">
+                        Comprar ahora
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div>
+                    <h3>K-MERCH STORE 💜</h3>
+
+                    <p>
+                        Un espacio creado para los amantes del K-pop.
+                        Encuentra álbumes, photocards y mucho más.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Explora</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Mi cuenta</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="carrito.html">Mi carrito</a></li>
+                        <li><a href="catalogo.html">Productos</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 K-MERCH STORE. Todos los derechos reservados.
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
+    <script src="js/inicio.js"></script>
+
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js')
+        .then(reg => console.log('SW registrado:', reg.scope))
+        .catch(err => console.error('Error al registrar SW:', err));
+    });
+  }
+</script>
+
+
+</body>
+</html>

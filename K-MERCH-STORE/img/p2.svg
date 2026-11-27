@@ -1,0 +1,16 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg2" x2="1" y2="1">
+      <stop stop-color="#ffd6eb"/>
+      <stop offset="1" stop-color="#d68ab9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="35" fill="url(#bg2)"/>
+  <circle cx="300" cy="290" r="205" fill="#fff" opacity=".22"/>
+  <rect x="130" y="85" width="340" height="430" rx="15" fill="#17131d" stroke="#fff" stroke-width="5"/>
+  <text x="300" y="190" fill="#fff" font-family="Arial" font-size="29" text-anchor="middle" letter-spacing="7">BLACKPINK</text>
+  <path d="M190 235 L245 235 L275 330 L305 235 L360 235 L390 330 L420 235" fill="none" stroke="#f3a5ce" stroke-width="15" stroke-linejoin="round"/>
+  <text x="300" y="415" fill="#f6a8d1" font-family="Arial" font-size="53" font-weight="bold" text-anchor="middle">BORN PINK</text>
+  <text x="300" y="455" fill="#fff" font-family="Arial" font-size="16" text-anchor="middle" letter-spacing="5">THE ALBUM</text>
+</svg>

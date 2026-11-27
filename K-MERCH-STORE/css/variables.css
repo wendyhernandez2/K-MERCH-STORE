@@ -1,0 +1,70 @@
+
+/* =========================================
+   K-MERCH STORE
+   Variables generales del proyecto
+========================================= */
+
+:root {
+    /* Colores principales */
+    --primary: #9b72cf;
+    --primary-dark: #7950ad;
+    --primary-light: #eadcf8;
+
+    /* Colores secundarios */
+    --secondary: #f4a7c5;
+    --accent: #d9b8f5;
+
+    /* Fondos */
+    --background: #fcfaff;
+    --surface: #ffffff;
+    --surface-soft: #f5effb;
+
+    /* Textos */
+    --text: #30263b;
+    --text-light: #82768e;
+
+    /* Bordes y sombras */
+    --border: #eadff2;
+    --shadow: 0 8px 25px rgba(93, 57, 125, 0.10);
+
+    /* Estados */
+    --success: #4caf83;
+    --danger: #e66b85;
+
+    /* Diseño */
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 22px;
+
+    /* Transiciones */
+    --transition: all 0.3s ease;
+
+    /* Tipografía */
+    --font-main: 'Segoe UI', Arial, sans-serif;
+
+    /* Contenedor */
+    --container: 1200px;
+}
+
+/* =========================================
+   MODO OSCURO
+========================================= */
+
+[data-theme="dark"] {
+    --primary: #bd9ae8;
+    --primary-dark: #a17ad1;
+    --primary-light: #443456;
+
+    --secondary: #e69abb;
+    --accent: #a987cf;
+
+    --background: #17131e;
+    --surface: #241d2d;
+    --surface-soft: #30263a;
+
+    --text: #f5effa;
+    --text-light: #c1b4cc;
+
+    --border: #44364f;
+    --shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}

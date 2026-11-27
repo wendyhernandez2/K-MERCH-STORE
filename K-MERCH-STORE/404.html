@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CONFIGURACIÓN PWA -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0d6efd">
+
+  <title>Página no encontrada | K-MERCH STORE</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">K-MERCH <span>STORE</span></a>
+  </header>
+
+  <main class="page-container error-page">
+    <div class="error-content">
+      <p class="eyebrow">UPS... 💜</p>
+      <h1>404</h1>
+      <h2>¡Página no encontrada!</h2>
+      <p>Lo sentimos, parece que esta página se perdió entre tantos photocards.</p>
+
+      <a href="index.html" class="btn btn-primary">
+        Volver al inicio
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 K-MERCH STORE. Hecho con 💜 para fans del K-pop.</p>
+  </footer>
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js')
+        .then(reg => console.log('SW registrado:', reg.scope))
+        .catch(err => console.error('Error al registrar SW:', err));
+    });
+  }
+</script>
+</body>
+</html>

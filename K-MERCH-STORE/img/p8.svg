@@ -1,0 +1,17 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg8" x2="1" y2="1">
+      <stop stop-color="#e8d9ff"/>
+      <stop offset="1" stop-color="#bd8cda"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="35" fill="url(#bg8)"/>
+  <circle cx="300" cy="270" r="180" fill="#fff" opacity=".2"/>
+  <path d="M150 235 L300 155 L450 235 L450 420 L300 505 L150 420 Z" fill="#8e65bd" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M150 235 L300 320 L450 235" fill="none" stroke="#fff" stroke-width="8"/>
+  <path d="M300 320 L300 505" stroke="#fff" stroke-width="8"/>
+  <path d="M265 155 Q240 75 190 110 Q165 150 300 210 Q435 150 410 110 Q360 75 335 155" fill="#f5b6df" stroke="#fff" stroke-width="7"/>
+  <text x="300" y="390" text-anchor="middle" fill="#fff" font-family="Arial" font-size="100" font-weight="bold">?</text>
+  <text x="300" y="555" text-anchor="middle" fill="#fff" font-family="Arial" font-size="30" font-weight="bold">MYSTERY BOX</text>
+</svg>

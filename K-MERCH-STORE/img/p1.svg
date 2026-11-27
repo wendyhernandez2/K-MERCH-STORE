@@ -1,0 +1,24 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eadcff"/>
+      <stop offset="100%" stop-color="#a77bd4"/>
+    </linearGradient>
+    <linearGradient id="album" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#29233c"/>
+      <stop offset="100%" stop-color="#6b4b91"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="35" fill="url(#bg)"/>
+  <circle cx="470" cy="120" r="75" fill="#fff" opacity=".25"/>
+  <circle cx="110" cy="470" r="95" fill="#fff" opacity=".2"/>
+  <rect x="130" y="95" width="340" height="410" rx="18" fill="#fff" opacity=".35" transform="rotate(-7 300 300)"/>
+  <rect x="145" y="85" width="310" height="420" rx="14" fill="url(#album)" stroke="#fff" stroke-width="5"/>
+  <text x="300" y="190" text-anchor="middle" fill="#fff" font-size="28" font-family="Arial" letter-spacing="8">BTS</text>
+  <path d="M220 250 L380 250 L350 360 L250 360 Z" fill="#c9a8ed" opacity=".8"/>
+  <circle cx="300" cy="305" r="42" fill="#fff" opacity=".85"/>
+  <path d="M300 275 L300 335 M270 305 L330 305" stroke="#72529a" stroke-width="8" stroke-linecap="round"/>
+  <text x="300" y="420" text-anchor="middle" fill="#fff" font-size="48" font-weight="bold" font-family="Arial">PROOF</text>
+  <text x="300" y="455" text-anchor="middle" fill="#e9dafa" font-size="15" font-family="Arial" letter-spacing="4">ANTHOLOGY ALBUM</text>
+</svg>

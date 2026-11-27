@@ -1,0 +1,19 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg3" x2="1" y2="1">
+      <stop stop-color="#e8d9ff"/>
+      <stop offset="1" stop-color="#a88bd8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="35" fill="url(#bg3)"/>
+  <rect x="145" y="55" width="310" height="490" rx="25" fill="#fff" opacity=".9"/>
+  <rect x="165" y="75" width="270" height="450" rx="18" fill="#d7c4f0"/>
+  <circle cx="300" cy="230" r="85" fill="#f3c6ad"/>
+  <path d="M215 225 Q210 100 300 125 Q390 100 385 225 Q350 175 300 180 Q250 175 215 225" fill="#38283c"/>
+  <path d="M195 475 Q205 325 300 325 Q395 325 405 475" fill="#594575"/>
+  <circle cx="270" cy="240" r="7" fill="#38283c"/>
+  <circle cx="330" cy="240" r="7" fill="#38283c"/>
+  <path d="M280 275 Q300 290 320 275" fill="none" stroke="#9b5969" stroke-width="5" stroke-linecap="round"/>
+  <text x="300" y="505" text-anchor="middle" fill="#fff" font-size="23" font-family="Arial" font-weight="bold">BTS PHOTO CARD</text>
+</svg>

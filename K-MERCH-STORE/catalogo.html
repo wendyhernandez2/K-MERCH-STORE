@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora todos los productos de K-MERCH STORE.">
+  <title>Catálogo | K-MERCH STORE</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">K-MERCH <span>STORE</span></a>
+
+    <nav class="main-nav">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html" aria-current="page">Catálogo</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="carrito.html">Carrito (<span id="cart-count">0</span>)</a>
+    </nav>
+
+    <button id="theme-toggle" class="btn btn-secondary" type="button">
+      🌙
+    </button>
+  </header>
+
+  <main class="page-container">
+    <section class="page-heading">
+      <p class="eyebrow">DESCUBRE TUS FAVORITOS</p>
+      <h1>Catálogo K-pop 💜</h1>
+      <p>Encuentra álbumes, photocards, lightsticks y accesorios.</p>
+    </section>
+
+    <section class="catalog-filters">
+      <input
+        type="search"
+        id="search-input"
+        placeholder="Buscar producto o artista..."
+        aria-label="Buscar productos"
+      >
+
+      <select id="category-filter" aria-label="Filtrar por categoría">
+        <option value="">Todas las categorías</option>
+        <option value="Albumes">Álbumes</option>
+        <option value="Photocards">Photocards</option>
+        <option value="Lightsticks">Lightsticks</option>
+        <option value="Accesorios">Accesorios</option>
+      </select>
+
+      <select id="sort-filter" aria-label="Ordenar productos">
+        <option value="">Ordenar por</option>
+        <option value="low-high">Precio: menor a mayor</option>
+        <option value="high-low">Precio: mayor a menor</option>
+        <option value="name">Nombre</option>
+      </select>
+    </section>
+
+    <section id="catalog-products" class="product-grid">
+      <p>Cargando productos...</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 K-MERCH STORE. Hecho con 💜 para fans del K-pop.</p>
+  </footer>
+  <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js')
+        .then(reg => console.log('SW registrado:', reg.scope))
+        .catch(err => console.error('Error al registrar SW:', err));
+    });
+  }
+</script>
+</body>
+</html>
